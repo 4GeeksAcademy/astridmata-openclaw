@@ -1,0 +1,5 @@
+.openclaw/
+.env
+*.key
+node_modules/
+.cache/
